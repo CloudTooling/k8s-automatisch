@@ -1,6 +1,6 @@
 dependencies:
 - name: postgresql
   repository: https://charts.bitnami.com/bitnami
-  version: 18.12.34
-digest: sha256:406ce284e32624147ec40bd43e5e8ef985d0531d55109812947438b18c7f3a37
-generated: "2026-12-13T09:29:35.175515785Z"
+  version: 19.0.0
+digest: sha256:81da5925671830b0050681ad2eaeb9069eb11216afb877df880eb6f0acd7fe42
+generated: "2027-01-01T11:16:29.06873311Z"
